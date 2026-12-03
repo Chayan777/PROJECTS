@@ -105,31 +105,58 @@ This dashboard can help stakeholders:
 - Support strategic and operational decision-making.
 
 ---
+# 🏦 Banking Analytics Dashboard | Power BI
 
+An interactive banking analytics project developed using Microsoft Power BI to analyze banking performance, customers, branches, cards, loans, payments, and fraud risks.
 
-## 📷 Dashboard Previews
+## 📊 Dashboard Previews
 
-### 🏦 Executive Dashboard
-![Executive Dashboard](POWERBI/DASHBOARD/executive.png)
+### 1. Executive Dashboard
+![Executive Dashboard](DASHBOARD/executive.png)
 
-### 💳 Payments & Fraud Analysis
-![Payments & Fraud Dashboard](DASHBOARD/payment%20%26%20fraud.png)
+### 2. Branches & HR Dashboard
+![Branches & HR](DASHBOARD/branches%20%26%20hr.png)
 
-### 💰 Loans & Risk Analysis
-![Loans & Risk Dashboard](DASHBOARD/loans%20%26%20risks.png)
+### 3. Cards & Customers Dashboard
+![Cards & Customers](DASHBOARD/cards%20%26%20customers.png)
 
-### 👥 Cards & Customer Analysis
-![Cards & Customers Dashboard](DASHBOARD/cards%20%26%20customers.png)
+### 4. Loans & Risks Dashboard
+![Loans & Risks](DASHBOARD/loans%20%26%20risks.png)
 
-### 🏢 Branches & HR Analysis
-![Branches & HR Dashboard](DASHBOARD/branches%20%26%20hr.png)
+### 5. Payment & Fraud Dashboard
+![Payment & Fraud](DASHBOARD/payment%20%26%20fraud.png)
 
-### 📍 Geographic & Branch Analysis
-![Geo & Branch Dashboard](DASHBOARD/geo%20%26%20branch%20map.png)
+### 6. Geo & Branch Map Dashboard
+![Geo & Branch Map](DASHBOARD/geo%20%26%20branch%20map.png)
 
-### 🔍 Bank Drill-Through Analysis
-![Bank Drill Through Dashboard](DASHBOARD/bank%20drill%20through.png)
+### 7. Bank Drill Through Dashboard
+![Bank Drill Through](DASHBOARD/bank%20drill%20through.png)
+
 ---
+
+## 📁 Repository Structure
+
+```text
+POWERBI/
+│
+├── DASHBOARD/
+│   ├── README.md
+│   ├── executive.png
+│   ├── branches & hr.png
+│   ├── cards & customers.png
+│   ├── loans & risks.png
+│   ├── payment & fraud.png
+│   ├── geo & branch map.png
+│   └── bank drill through.png
+│
+├── DATA/
+│
+└── POWERBI_FILE/
+    ├── README.md
+    └── bank_Analysis.pbix
+
+
+
 
 ## 🚀 How to Use
 
