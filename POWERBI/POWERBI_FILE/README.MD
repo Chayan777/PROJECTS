@@ -113,22 +113,22 @@ This dashboard can help stakeholders:
 ![Executive Dashboard](DASHBOARDS/executive.png)
 
 ### 💳 Payments & Fraud Analysis
-![Payments & Fraud Dashboard](DASHBOARDS/payment%20%26%20fraud.png)
+![Payments & Fraud Dashboard](DASHBOARD/payment%20%26%20fraud.png)
 
 ### 💰 Loans & Risk Analysis
-![Loans & Risk Dashboard](DASHBOARDS/loans%20%26%20risks.png)
+![Loans & Risk Dashboard](DASHBOARD/loans%20%26%20risks.png)
 
 ### 👥 Cards & Customer Analysis
-![Cards & Customers Dashboard](DASHBOARDS/cards%20%26%20customers.png)
+![Cards & Customers Dashboard](DASHBOARD/cards%20%26%20customers.png)
 
 ### 🏢 Branches & HR Analysis
-![Branches & HR Dashboard](DASHBOARDS/branches%20%26%20hr.png)
+![Branches & HR Dashboard](DASHBOARD/branches%20%26%20hr.png)
 
 ### 📍 Geographic & Branch Analysis
-![Geo & Branch Dashboard](DASHBOARDS/geo%20%26%20branch%20map.png)
+![Geo & Branch Dashboard](DASHBOARD/geo%20%26%20branch%20map.png)
 
 ### 🔍 Bank Drill-Through Analysis
-![Bank Drill Through Dashboard](DASHBOARDS/bank%20drill%20through.png)
+![Bank Drill Through Dashboard](DASHBOARD/bank%20drill%20through.png)
 ---
 
 ## 🚀 How to Use
