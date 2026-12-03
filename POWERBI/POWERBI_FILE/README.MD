@@ -134,30 +134,6 @@ An interactive banking analytics project developed using Microsoft Power BI to a
 
 ---
 
-## 📁 Repository Structure
-
-```text
-POWERBI/
-│
-├── DASHBOARD/
-│   ├── README.md
-│   ├── executive.png
-│   ├── branches & hr.png
-│   ├── cards & customers.png
-│   ├── loans & risks.png
-│   ├── payment & fraud.png
-│   ├── geo & branch map.png
-│   └── bank drill through.png
-│
-├── DATA/
-│
-└── POWERBI_FILE/
-    ├── README.md
-    └── bank_Analysis.pbix
-
-
-
-
 ## 🚀 How to Use
 
 1. Clone or download this repository.
