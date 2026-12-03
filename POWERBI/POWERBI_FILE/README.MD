@@ -110,7 +110,7 @@ This dashboard can help stakeholders:
 ## 📷 Dashboard Previews
 
 ### 🏦 Executive Dashboard
-![Executive Dashboard](DASHBOARD/executive.png)
+![Executive Dashboard](POWERBI/DASHBOARD/executive.png)
 
 ### 💳 Payments & Fraud Analysis
 ![Payments & Fraud Dashboard](DASHBOARD/payment%20%26%20fraud.png)
